@@ -1,0 +1,5 @@
+{
+  "name": "SlopSentry - AI Content Detector",
+  "description": "Detect AI-generated content on Dev.to, Hashnode, and Medium with real-time visual indicators.",
+  "requestFramePermissions": []
+}

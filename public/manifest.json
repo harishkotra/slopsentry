@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "SlopSentry - AI Content Detector",
+  "version": "1.0.0",
+  "description": "Detect AI-generated content on Dev.to, Hashnode, and Medium.",
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": [
+    "*://*.dev.to/*",
+    "*://*.hashnode.com/*",
+    "*://*.hashnode.dev/*",
+    "*://*.medium.com/*",
+    "https://api.openai.com/*",
+    "https://api.anthropic.com/*",
+    "https://openrouter.ai/*",
+    "https://aisa.one/*",
+    "http://localhost:11434/*"
+  ],
+  "action": {
+    "default_popup": "index.html"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.dev.to/*",
+        "*://*.hashnode.com/*",
+        "*://*.hashnode.dev/*",
+        "*://*.medium.com/*"
+      ],
+      "js": ["content.js"],
+      "css": ["content.css"]
+    }
+  ]
+}
