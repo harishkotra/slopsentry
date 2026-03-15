@@ -2,6 +2,11 @@
 
 SlopSentry is a powerful Chrome extension designed to detect and highlight AI-generated content ("AI Slop") on Dev.to, Hashnode, and Medium. It helps you reclaim your reading experience by providing real-time visual indicators of content authenticity.
 
+<img src="https://i.ibb.co/Y4Q6dM67/Screenshot-at-Mar-15-19-49-17.png" alt="Screenshot at Mar 15 19 49 17" border="0">
+<img src="https://i.ibb.co/8DS1Fp0G/Screenshot-at-Mar-15-19-49-07.png" alt="Screenshot at Mar 15 19 49 07" border="0">
+<img src="https://i.ibb.co/vx0Y1sm3/Screenshot-at-Mar-15-19-26-17.png" alt="Screenshot at Mar 15 19 26 17" border="0">
+<img src="https://i.ibb.co/MrCDc5T/Screenshot-at-Mar-15-19-24-34.png" alt="Screenshot at Mar 15 19 24 34" border="0">
+
 ## Features
 
 - **Real-time Detection**: Automatically scans articles and comments as you scroll using a `MutationObserver`.
@@ -36,7 +41,7 @@ graph TD
     D -->|API Request| E[AI Provider - OpenAI/Claude/etc.]
     E -->|JSON Response| D
     D -->|Detection Result| A
-    A -->|Inject CSS| F[Visual Feedback (Borders/Badges)]
+    A -->|Inject CSS| F[Visual Feedback - Borders/Badges]
     G[Popup UI] -->|chrome.storage| H[Settings]
     H -->|Sync| D
     H -->|Sync| A
